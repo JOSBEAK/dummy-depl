@@ -2,7 +2,7 @@
   "routes": [
     {
       "src": "/(.*)",
-      "dest": "https://app.relio.in/$1"
+      "dest": "https://json.excalidraw.com/api/v2/post/$1"
     }
   ]
 }
